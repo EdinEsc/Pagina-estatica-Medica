@@ -46,17 +46,17 @@ export default function Header() {
                             <ul id="pq-main-menu" class="navbar-nav ml-auto">
                                <li class="menu-item current-menu-item">
                                   <a href="/">Home</a><i class="fa fa-chevron-down pq-submenu-icon"></i>
-                                  <ul class="sub-menu">
-                                     <li class="menu-item"><a href="/">Home 1</a></li>
-                                     <li class="menu-item"><a href="/emergency-care">Home 2</a></li>
-                                     <li class="menu-item"><a href="/about-us">Home 3</a></li>
-                                     <li class="menu-item"><a href="/services-showcase">Home 4</a></li>
-                                     <li class="menu-item"><a href="/our-doctors">Home 5</a></li>
-                                     <li class="menu-item"><a href="/testimonials">Home 6</a></li>
-                                     <li class="menu-item"><a href="/book-appointment">Home 7</a></li>
-                                     <li class="menu-item"><a href="/latest-news">Home 8</a></li>
-                                     <li class="menu-item"><a href="/contact-info">Home 9</a></li>
-                                  </ul>
+<ul class="sub-menu">
+                                      <li class="menu-item"><a href="/">Inicio Principal</a></li>
+                                      <li class="menu-item"><a href="/emergency-care">Atención de Emergencia</a></li>
+                                      <li class="menu-item"><a href="/about-us">Sobre Nosotros</a></li>
+                                      <li class="menu-item"><a href="/services-showcase">Nuestros Servicios</a></li>
+                                      <li class="menu-item"><a href="/our-doctors">Nuestros Doctores</a></li>
+                                      <li class="menu-item"><a href="/testimonials">Testimonios</a></li>
+                                      <li class="menu-item"><a href="/book-appointment">Reservar Cita</a></li>
+                                      <li class="menu-item"><a href="/latest-news">Últimas Noticias</a></li>
+                                      <li class="menu-item"><a href="/contact-info">Info de Contacto</a></li>
+                                   </ul>
                                </li>
                                <li class="menu-item">
                                   <a href="/#">Pages</a><i class="fa fa-chevron-down pq-submenu-icon"></i>
