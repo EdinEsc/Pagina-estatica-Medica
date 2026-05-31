@@ -1,0 +1,63 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "pages": "Páginas",
+    "services": "Servicios",
+    "projects": "Proyectos",
+    "blog": "Blog",
+    "contact": "Contáctanos",
+    "aboutUs": "Sobre Nosotros",
+    "ourServices": "Nuestros Servicios",
+    "ourProcess": "Nuestro Proceso",
+    "ourPlans": "Nuestros Planes",
+    "ourDoctors": "Nuestros Doctores",
+    "makeAppointment": "Agendar Cita",
+    "faq": "Preguntas Frecuentes",
+    "emergencyCare": "Atención de Emergencias",
+    "servicesShowcase": "展示 de Servicios",
+    "testimonials": "Testimonios",
+    "bookAppointment": "Reservar Cita",
+    "latestNews": "Últimas Noticias",
+    "contactInfo": "Información de Contacto",
+    "mainHome": "Inicio Principal"
+  },
+  "hero": {
+    "title": "Bienvenido a Medicate",
+    "subtitle": "Servicios de Atención Médica Profesional",
+    "getStarted": "Comenzar"
+  },
+  "footer": {
+    "about": "Sobre Medicate",
+    "aboutText": "Brindamos servicios de atención médica profesional con doctores experimentados e instalaciones modernas.",
+    "quickLinks": "Enlaces Rápidos",
+    "services": "Servicios",
+    "contact": "Contacto",
+    "copyright": "© 2024 Medicate. Todos los Derechos Reservados."
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "phone": "Teléfono",
+    "email": "Correo Electrónico",
+    "address": "Dirección",
+    "sendMessage": "Enviar Mensaje",
+    "name": "Tu Nombre",
+    "emailField": "Tu Correo",
+    "subject": "Asunto",
+    "message": "Tu Mensaje",
+    "submit": "Enviar"
+  },
+  "services": {
+    "title": "Nuestros Servicios",
+    "subtitle": "Lo Que Ofrecemos",
+    "cardiology": "Cardiología",
+    "neurology": "Neurología",
+    "dental": "Cuidado Dental",
+    "eyeCare": "Cuidado de la Vista",
+    "orthopaedics": "Ortopedia"
+  },
+  "doctors": {
+    "title": "Nuestros Doctores",
+    "subtitle": "Conoce a Nuestros Especialistas",
+    "bookNow": "Reservar Ahora"
+  }
+}

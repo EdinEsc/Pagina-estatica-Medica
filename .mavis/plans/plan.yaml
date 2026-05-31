@@ -1,0 +1,99 @@
+﻿version: 1
+plan:
+  name: 'Arquitectura Limpia - Fase 1: Limpieza'
+  max_concurrency: 3
+  max_consecutive_failures: 2
+  max_cycles: 10
+  auto_reject_retries: 1
+  verifier_config:
+    default_verifiers: [verifier]
+
+tasks:
+  - id: cleanup-root-duplicates
+    title: 'Eliminar archivos duplicados de la raíz'
+    prompt: |
+      Eliminar los siguientes directorios de la raíz del proyecto (C:\PROYECTO-Next.js\template) ya que son duplicados de public/:
+      - css/ (duplicado de public/css/)
+      - js/ (duplicado de public/js/)
+      - fonts/ (duplicado de public/fonts/)
+      - images/ (duplicado de public/images/)
+      - rev/ (duplicado de public/rev/)
+      - build_output.txt
+      - build_output2.txt
+
+      IMPORTANTE: Usa mavis-trash para cada directorio/archivo para que el usuario pueda recuperar si algo sale mal.
+      Después de eliminar, verifica que public/ tiene las carpetas css/, js/, fonts/, images/, rev/ intactas.
+      Reportar qué se eliminó y qué quedó en public/.
+    assigned_to: coder
+    verified_by: verifier
+    verify_prompt: |
+      Verificar que los directorios duplicados fueron eliminados de la raíz y que public/ tiene las carpetas intactas.
+      Listar lo que existe en la raíz después de la limpieza.
+
+  - id: move-scripts
+    title: 'Mover scripts de migración a scripts/'
+    prompt: |
+      Mover los siguientes archivos de la raíz (C:\PROYECTO-Next.js\template) a la carpeta scripts/:
+      - extract-all-pages.js
+      - extract-all.js
+      - extract-layout.js
+      - extract.js
+      - fix-fonts.js
+      - download-fonts.js
+      - check_migration.js
+      - check_migration_2.js
+      - test-regex.js
+
+      1. Crear la carpeta scripts/ si no existe
+      2. Mover todos los archivos usando mavis-trash para cada uno
+      3. Crear scripts/README.md con documentación de cada script
+      Reportar qué archivos se movieron y el contenido del README.
+    assigned_to: coder
+    verified_by: verifier
+    verify_prompt: |
+      Verificar que todos los archivos de migración están en scripts/ y que el README.md existe con documentación.
+
+  - id: create-config
+    title: 'Crear src/config/ con site.js, navigation.js, assets.js'
+    prompt: |
+      Crear la carpeta src/config/ y los siguientes archivos:
+
+      1. src/config/site.js - Datos del sitio (metadata, contacto, redes sociales)
+      2. src/config/navigation.js - Estructura del menú principal
+      3. src/config/assets.js - Lista de CSS y JS a cargar
+
+      Revisa las páginas existentes para extraer los datos reales (teléfono, email, etc.) de los HTML inline.
+      NO pongas datos inventados. Usar constant names significativos.
+    assigned_to: coder
+    verified_by: verifier
+    verify_prompt: |
+      Verificar que los archivos en src/config/ contienen datos extraídos de las páginas reales,
+      no datos inventados. Revisar que no haya placeholders como "TODO" o datos de ejemplo.
+
+  - id: cleanup-src-duplicates
+    title: 'Eliminar src/scripts/ y src/styles/'
+    prompt: |
+      Eliminar usando mavis-trash (en este orden):
+      - src/styles/
+      - src/scripts/
+      - src/components/Layout.jsx
+
+      IMPORTANTE: Verificar primero que public/css/ y public/js/ tienen los archivos necesarios.
+      Reportar qué se eliminó y qué quedó en src/components/.
+    assigned_to: coder
+    verified_by: verifier
+    verify_prompt: |
+      Verificar que las carpetas duplicadas fueron eliminadas y que los componentes principales (Header, Footer) siguen existiendo.
+
+  - id: final-verification
+    title: 'Verificar que el build compila'
+    prompt: |
+      Ejecutar npm run build en C:\PROYECTO-Next.js\template y verificar:
+      1. El build compila sin errores
+      2. No hay referencias a src/scripts o src/styles en app/
+      3. Las páginas principales cargan
+
+      Si hay errores, listarlos específicamente para poder corregir.
+    assigned_to: verifier
+    role: verify-as-task
+    timeout_ms: 300000

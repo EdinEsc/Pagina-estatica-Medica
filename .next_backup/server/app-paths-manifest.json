@@ -1,0 +1,7 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/[locale]/page": "app/[locale]/page.js",
+  "/[locale]/services/angioplasty/page": "app/[locale]/services/angioplasty/page.js",
+  "/[locale]/about-us/page": "app/[locale]/about-us/page.js",
+  "/[locale]/our-services/page": "app/[locale]/our-services/page.js"
+}

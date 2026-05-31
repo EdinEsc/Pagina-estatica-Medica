@@ -1,0 +1,257 @@
+/* ===== DARK MODE STYLES ===== */
+
+/* Transition for smooth toggling */
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+html.dark-mode {
+  color-scheme: dark;
+}
+
+/* --- Body & global background --- */
+html.dark-mode body,
+html.dark-mode {
+  background-color: #0f172a !important;
+  color: #e2e8f0 !important;
+}
+
+/* --- Header --- */
+html.dark-mode #pq-header,
+html.dark-mode .pq-top-header,
+html.dark-mode .pq-bottom-header,
+html.dark-mode .pq-has-sticky,
+html.dark-mode .navbar,
+html.dark-mode .navbar-light {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+html.dark-mode .pq-top-header {
+  background-color: #0f172a !important;
+}
+
+html.dark-mode .pq-header-contact a,
+html.dark-mode .pq-header-contact span,
+html.dark-mode .pq-header-social a,
+html.dark-mode .navbar-nav .menu-item > a,
+html.dark-mode .navbar-nav .menu-item > a > i {
+  color: #cbd5e1 !important;
+}
+
+html.dark-mode .navbar-nav .menu-item > a:hover {
+  color: #60a5fa !important;
+}
+
+html.dark-mode .sub-menu {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+html.dark-mode .sub-menu .menu-item a {
+  color: #cbd5e1 !important;
+}
+
+html.dark-mode .sub-menu .menu-item a:hover {
+  color: #60a5fa !important;
+  background-color: #334155 !important;
+}
+
+/* --- Breadcrumb --- */
+html.dark-mode .pq-breadcrumb {
+  background-color: #1e293b !important;
+}
+
+html.dark-mode .breadcrumb-item a,
+html.dark-mode .breadcrumb-item.active,
+html.dark-mode .pq-breadcrumb-title h2 {
+  color: #e2e8f0 !important;
+}
+
+/* --- Sections / Content areas --- */
+html.dark-mode section,
+html.dark-mode .pq-section,
+html.dark-mode .pq-bg-grey,
+html.dark-mode .pq-bg-white,
+html.dark-mode .bg-white {
+  background-color: #0f172a !important;
+}
+
+html.dark-mode .pq-bg-dark {
+  background-color: #1e293b !important;
+}
+
+/* --- Cards and boxes --- */
+html.dark-mode .pq-service-box,
+html.dark-mode .pq-blog-post,
+html.dark-mode .card,
+html.dark-mode .pq-portfolio-block,
+html.dark-mode .pq-icon-box,
+html.dark-mode .pq-testimonial-box,
+html.dark-mode .pq-team-box,
+html.dark-mode .pq-faq-box,
+html.dark-mode .pq-counter-box,
+html.dark-mode .pq-process-step {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3) !important;
+}
+
+html.dark-mode .pq-service-box:hover,
+html.dark-mode .pq-blog-post:hover,
+html.dark-mode .pq-icon-box:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* --- Text --- */
+html.dark-mode h1, html.dark-mode h2, html.dark-mode h3,
+html.dark-mode h4, html.dark-mode h5, html.dark-mode h6 {
+  color: #f1f5f9 !important;
+}
+
+html.dark-mode p,
+html.dark-mode span,
+html.dark-mode li,
+html.dark-mode label,
+html.dark-mode .pq-section-subtitle,
+html.dark-mode .pq-blog-post .pq-blog-description p {
+  color: #94a3b8 !important;
+}
+
+html.dark-mode a {
+  color: #60a5fa !important;
+}
+
+html.dark-mode a:hover {
+  color: #93c5fd !important;
+}
+
+/* --- Buttons --- */
+html.dark-mode .pq-button {
+  background-color: #2563eb !important;
+  color: #fff !important;
+}
+
+html.dark-mode .pq-button:hover {
+  background-color: #1d4ed8 !important;
+}
+
+/* --- Footer --- */
+html.dark-mode footer,
+html.dark-mode .pq-footer,
+html.dark-mode .pq-footer-style-1 {
+  background-color: #0c1322 !important;
+  color: #94a3b8 !important;
+}
+
+html.dark-mode footer h4,
+html.dark-mode footer h5,
+html.dark-mode .pq-footer h4,
+html.dark-mode .pq-footer h5 {
+  color: #f1f5f9 !important;
+}
+
+html.dark-mode footer a,
+html.dark-mode .pq-footer a {
+  color: #64748b !important;
+}
+
+html.dark-mode footer a:hover,
+html.dark-mode .pq-footer a:hover {
+  color: #60a5fa !important;
+}
+
+html.dark-mode .pq-copyright {
+  background-color: #070d1a !important;
+  border-color: #1e293b !important;
+}
+
+/* --- Forms / Inputs --- */
+html.dark-mode input,
+html.dark-mode textarea,
+html.dark-mode select,
+html.dark-mode .form-control {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+html.dark-mode input::placeholder,
+html.dark-mode textarea::placeholder {
+  color: #64748b !important;
+}
+
+html.dark-mode input:focus,
+html.dark-mode textarea:focus,
+html.dark-mode select:focus,
+html.dark-mode .form-control:focus {
+  border-color: #60a5fa !important;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.15) !important;
+}
+
+/* --- Sidebar / Widgets --- */
+html.dark-mode .widget,
+html.dark-mode .sidebar,
+html.dark-mode .pq-sidebar-widget {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+/* --- Tables --- */
+html.dark-mode table,
+html.dark-mode th,
+html.dark-mode td {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+/* --- Scrollbar --- */
+html.dark-mode ::-webkit-scrollbar {
+  width: 8px;
+}
+
+html.dark-mode ::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+html.dark-mode ::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+html.dark-mode ::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* --- Misc elements --- */
+html.dark-mode hr {
+  border-color: #334155 !important;
+}
+
+html.dark-mode .accordion-item,
+html.dark-mode .accordion-button {
+  background-color: #1e293b !important;
+  color: #e2e8f0 !important;
+  border-color: #334155 !important;
+}
+
+html.dark-mode .accordion-button:not(.collapsed) {
+  background-color: #334155 !important;
+  color: #60a5fa !important;
+}
+
+html.dark-mode .pq-counter-num,
+html.dark-mode .pq-counter-title {
+  color: #f1f5f9 !important;
+}
+
+html.dark-mode img {
+  opacity: 0.92;
+}
+
+/* Sticky header in dark mode */
+html.dark-mode .pq-header-sticky {
+  background-color: #1e293b !important;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.5) !important;
+}

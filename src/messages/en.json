@@ -1,0 +1,63 @@
+{
+  "nav": {
+    "home": "Home",
+    "pages": "Pages",
+    "services": "Services",
+    "projects": "Projects",
+    "blog": "Blog",
+    "contact": "Contact Us",
+    "aboutUs": "About Us",
+    "ourServices": "Our Services",
+    "ourProcess": "Our Process",
+    "ourPlans": "Our Plans",
+    "ourDoctors": "Our Doctors",
+    "makeAppointment": "Make Appointment",
+    "faq": "FAQ",
+    "emergencyCare": "Emergency Care",
+    "servicesShowcase": "Services Showcase",
+    "testimonials": "Testimonials",
+    "bookAppointment": "Book Appointment",
+    "latestNews": "Latest News",
+    "contactInfo": "Contact Info",
+    "mainHome": "Main Home"
+  },
+  "hero": {
+    "title": "Welcome to Medicate",
+    "subtitle": "Professional Healthcare Services",
+    "getStarted": "Get Started"
+  },
+  "footer": {
+    "about": "About Medicate",
+    "aboutText": "We provide professional healthcare services with experienced doctors and modern facilities.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "copyright": "© 2024 Medicate. All Rights Reserved."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "sendMessage": "Send Message",
+    "name": "Your Name",
+    "emailField": "Your Email",
+    "subject": "Subject",
+    "message": "Your Message",
+    "submit": "Submit"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "What We Offer",
+    "cardiology": "Cardiology",
+    "neurology": "Neurology",
+    "dental": "Dental Care",
+    "eyeCare": "Eye Care",
+    "orthopaedics": "Orthopaedics"
+  },
+  "doctors": {
+    "title": "Our Doctors",
+    "subtitle": "Meet Our Specialists",
+    "bookNow": "Book Now"
+  }
+}
